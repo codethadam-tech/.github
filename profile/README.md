@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Optional: Place your finalized codethadam-logo.svg inside the .github repo's assets/ folder -->
-  <img src="./assets/codethadam-logo.svg" alt="CodeThadam" width="380" />
+  <img src="./assets/codethadam-logo_svg.svg" alt="CodeThadam" width="380" />
 
   <h3>Building a Path Through Technology.</h3>
 
